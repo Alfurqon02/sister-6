@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sister 4</title>
+    <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.7/dist/htmx.min.js" integrity="sha384-ZBXiYtYQ6hJ2Y0ZNoYuI+Nq5MqWBr+chMrS/RkXpNzQCApHEhOt2aY8EJgqwHLkJ" crossorigin="anonymous"></script>
+    <style>
+      :root {
+        color-scheme: light dark;
+      }
+      body {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial,
+          sans-serif;
+        margin: 2rem;
+      }
+      .row {
+        margin-bottom: 1rem;
+      }
+      button {
+        margin: 0.25rem 0.5rem 0.25rem 0;
+        padding: 0.5rem 0.75rem;
+        border-radius: 0.5rem;
+        border: 1px solid #bbb;
+        cursor: pointer;
+      }
+      .box {
+        border: 1px solid #ddd;
+        border-radius: 0.75rem;
+        padding: 1rem;
+        margin-top: 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Tugas Sister Pertemuan 4</h1>
+    <div class="row">
+      <button hx-get="/file/10kb" hx-target="#result" hx-swap="innerHTML">
+        10 KB
+      </button>
+      <button hx-get="/file/100kb" hx-target="#result" hx-swap="innerHTML">
+        100 KB
+      </button>
+      <button hx-get="/file/1mb" hx-target="#result" hx-swap="innerHTML">
+        1 MB
+      </button>
+      <button hx-get="/file/5mb" hx-target="#result" hx-swap="innerHTML">
+        5 MB
+      </button>
+      <button hx-get="/file/10mb" hx-target="#result" hx-swap="innerHTML">
+        10 MB
+      </button>
+    </div>
+
+    <div id="result" class="box">
+    </div>
+  </body>
+</html>

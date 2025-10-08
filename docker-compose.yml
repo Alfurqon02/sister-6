@@ -1,0 +1,17 @@
+services:
+  sister-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: sister-api
+    ports:
+      - "8081:8081"
+    restart: unless-stopped
+    environment:
+      - ENV=production
+    healthcheck:
+      test: ["CMD", "wget", "--quiet", "--tries=1", "--spider", "http://localhost:8081/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s

@@ -1,0 +1,23 @@
+# Exclude public directory from build context since it's generated at runtime
+public/
+
+# Exclude git files
+.git
+.gitignore
+
+# Exclude documentation
+*.md
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
+
+# Exclude editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Exclude build artifacts
+main
+*.exe
